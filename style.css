@@ -26,3 +26,8 @@ height: 40vh;
 background-color: rebeccapurple;
 
 }
+.box{
+    width: 400px;
+    height: 400px;
+    background-color: red;
+}
